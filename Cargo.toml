@@ -14,4 +14,4 @@ gloo-timers = "0.4.0"
 gloo-console = "0.4.0"
 gloo-utils = "0.3.0"
 ukebox = { version = "0.9.2" }
-tera = { version = "1" }
+tera = { version = "2" }
